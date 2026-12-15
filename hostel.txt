@@ -1,0 +1,26 @@
+  
+Invalid menu choice: C:\Users\naaga\AppData\Local\Programs\Python\Python314\python.exe "c:/Users/naaga/VS code projects/Python/main.py" | 2026-12-10 03:10:09  
+Added code 'MIKE3' with expiry 2027-12-31 and discount: 10% sibling fee-concession code | 2026-12-10 03:10:38  
+Code: MIKE3
+Discount: 10% sibling fee-concession code
+Expiry: 2027-12-31
+Status: Available | Result: accepted; status is now Used for this run | 2026-12-10 03:10:47  
+Code: MIKE3
+Discount: 10% sibling fee-concession code
+Expiry: 2027-12-31
+Status: Used | Result: already used | 2026-12-10 03:11:09  
+Code 'MAHI11': That discount code is not recognized. | 2026-12-10 03:11:31  
+Could not add code 'ARJUN6': Wrong date format.Enter the expiry date in YYYY-MM-DD format. | 2026-12-10 03:13:00  
+Invalid,Code cannot be empty. | 2026-12-10 03:13:07  
+Invalid,Expiry date cannot be empty. | 2026-12-10 03:13:16  
+Invalid menu choice: 4 | 2026-12-10 03:13:30  
+'Ammadi113': The coupon has already expired. | 2026-12-10 03:15:27  
+Added code 'SIBLING19' with expiry 2027-12-31 and discount: 10% sibling fee-concession code | 2026-12-10 15:03:36  
+Code: SIBLING19
+Discount: 10% sibling fee-concession code
+Expiry: 2027-12-31
+Status: Available | Result: accepted; status is now Used for this run | 2026-12-10 15:04:02  
+Code: SIBLING19
+Discount: 10% sibling fee-concession code
+Expiry: 2027-12-31
+Status: Used | Result: already used | 2026-12-10 15:05:00  
